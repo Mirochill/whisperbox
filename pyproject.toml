@@ -19,6 +19,7 @@ classifiers = [
 ]
 requires-python = ">=3.10"
 dependencies = [
+    "audioop-lts>=0.2.2; python_version >= '3.13'",
     "pydub>=0.25.1",
     "pyaudio>=0.2.13",
     "rich>=13.3.0",
